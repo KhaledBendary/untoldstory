@@ -23,7 +23,7 @@ const FALLBACK_TEAM_BY_LOCALE: Record<string, TeamMember[]> = {
   es: [{ name: 'Khaled Bendary', role: 'CEO', slug: 'khaled-bendary', bio: 'Fundador de The Untold Story, trabaja en cine, publicidad, documentales y producción en directo en Egipto, el Golfo y otros mercados.' }],
   fr: [{ name: 'Khaled Bendary', role: 'PDG', slug: 'khaled-bendary', bio: 'Fondateur de The Untold Story, il travaille dans le cinéma, la publicité, le documentaire et la production en direct en Égypte, dans le Golfe et au-delà.' }],
   it: [{ name: 'Khaled Bendary', role: 'CEO', slug: 'khaled-bendary', bio: 'Fondatore di The Untold Story, lavora nel cinema, nella pubblicità, nei documentari e nelle produzioni dal vivo in Egitto, nel Golfo e oltre.' }],
-  pt: [{ name: 'Khaled Bendary', role: 'CEO', slug: 'khaled-bendary', bio: 'Fundador da The Untold Story, trabalha em cinema, publicidade, documentários e produção em direto no Egito, no Golfo e além.' }],
+  pt: [{ name: 'Khaled Bendary', role: 'CEO', slug: 'khaled-bendary', bio: 'Fundador da The Untold Story, atua em cinema, publicidade, documentários e produção ao vivo no Egito, no Golfo e em outros mercados.' }],
   tr: [{ name: 'Khaled Bendary', role: 'CEO', slug: 'khaled-bendary', bio: 'The Untold Story’nin kurucusu; Mısır, Körfez bölgesi ve ötesinde film, reklam, belgesel ve canlı prodüksiyon alanlarında çalışır.' }],
   ru: [{ name: 'Khaled Bendary', role: 'Генеральный директор', slug: 'khaled-bendary', bio: 'Основатель The Untold Story, работающий в кино, рекламе, документальных фильмах и прямых эфирах в Египте, странах Персидского залива и за их пределами.' }],
   zh: [{ name: 'Khaled Bendary', role: '首席执行官', slug: 'khaled-bendary', bio: 'The Untold Story 创始人，业务涵盖埃及、海湾地区及其他市场的电影、广告、纪录片和现场直播制作。' }],
