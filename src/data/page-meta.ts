@@ -180,28 +180,28 @@ const IT: Record<PageKey, PageMeta> = {
 
 const PT: Record<PageKey, PageMeta> = {
   home: {
-    title: "Produção de filme e vídeo no Egito | The Untold Story",
-    description: "Produção completa de filmes, publicidade e conteúdo no Egito, Emirados e Arábia Saudita. Escritórios em Media Production City, Dubai e Jidá.",
+    title: "Produção de filmes e vídeos no Egito | The Untold Story",
+    description: "Produção completa de filmes, publicidade e conteúdo no Egito, Emirados e Arábia Saudita. Escritórios na Egyptian Media Production City, Dubai e Jidá.",
   },
   about: {
-    title: "Sobre nós — Estúdio de produção | The Untold Story",
-    description: "Um estúdio internacional de produção criativa dedicado a cinema, publicidade, documentário, televisão, directo, pós-produção e formatos próprios.",
+    title: "Sobre a The Untold Story — Estúdio de produção criativa",
+    description: "Um estúdio internacional de produção criativa que atua em cinema, publicidade, documentário, televisão, produção ao vivo, pós-produção e IP original.",
   },
   services: {
-    title: "Serviços — 13 ofícios de produção | The Untold Story",
-    description: "Produção local no Egito, publicidade, documentário, vídeo corporativo, transmissão ao vivo, pós-produção, CGI e localização.",
+    title: "Serviços — 13 especialidades de produção | The Untold Story",
+    description: "Produção no Egito, publicidade, documentário, vídeo corporativo, transmissão ao vivo, pós-produção, CGI e localização.",
   },
   work: {
     title: "Portfólio — Cinema e publicidade | The Untold Story",
-    description: "Seleção de anúncios, documentários, filmes corporativos, produções ao vivo e fotografia criados para marcas e instituições de todo o mundo.",
+    description: "Uma seleção de comerciais, documentários, filmes corporativos, produções ao vivo e fotografia criados para marcas e instituições do mundo todo.",
   },
   insights: {
-    title: "Perspetivas — Notas de bastidores | The Untold Story",
-    description: "Conhecimento de produção, guias práticos e notas de campo sobre cinema, publicidade, documentário, vídeo corporativo e produção no Médio Oriente.",
+    title: "Insights — Notas de campo | The Untold Story",
+    description: "Insights de produção, guias práticos e notas de campo sobre cinema, publicidade, documentário, vídeo corporativo e produção na região MENA.",
   },
   contact: {
-    title: "Contacto — Comece a sua produção | The Untold Story",
-    description: "Peça um orçamento à The Untold Story. Escritórios em Media Production City, Business Bay Dubai e Jidá. Escreva para bendary@globaluntoldstory.com.",
+    title: "Contato — Comece sua produção | The Untold Story",
+    description: "Peça um orçamento à The Untold Story. Escritórios na Egyptian Media Production City, Business Bay (Dubai) e Jidá. E-mail: bendary@globaluntoldstory.com.",
   },
 };
 

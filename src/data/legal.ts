@@ -736,60 +736,60 @@ const PT: Record<LegalKey, LegalDoc> = {
     title: "Política de privacidade",
     updated: "Última atualização",
     intro:
-      "Esta política explica o que a The Untold Story recolhe quando utiliza globaluntoldstory.com, porquê, e o que nos pode pedir.",
+      "Esta política explica o que a The Untold Story coleta quando você usa globaluntoldstory.com, por que coleta e o que você pode nos pedir.",
     sections: [
       { heading: "Quem somos", body: [
-        "A The Untold Story é um estúdio de produção de cinema, vídeo e conteúdo, com escritórios na Egyptian Media Production City, em Business Bay (Dubai) e em Jidá. Somos os responsáveis pelo tratamento dos dados aqui descritos.",
-        "Para qualquer questão sobre esta política, escreva para bendary@globaluntoldstory.com."] },
-      { heading: "O que nos fornece", body: [
-        "O formulário de contacto pede o seu nome, e-mail, telefone, o serviço que lhe interessa e a sua mensagem. Apenas o nome, o e-mail e a mensagem são obrigatórios.",
-        "Usamo-los para lhe responder e planear o trabalho sobre o qual nos escreve. Não os vendemos nem os usamos para comunicações comerciais que não pediu.",
-        "O seu pedido chega-nos por e-mail e fica guardado no nosso sistema de projetos para retomarmos a conversa. Conservamos os pedidos durante três anos e depois eliminamo-los."] },
-      { heading: "O que é recolhido automaticamente", body: [
-        "Usamos o Google Analytics 4 para perceber que páginas são lidas e como se chega até aqui. Regista páginas vistas, uma localização aproximada ao nível do país, dispositivo, navegador e site de proveniência. A Google recebe estes dados na qualidade de subcontratante.",
-        "Usamos o pixel da Meta para medir se a nossa publicidade chega ao público certo. Regista páginas vistas e pode associá-las a uma conta Meta se tiver sessão iniciada.",
-        "Na União Europeia e no Reino Unido nenhum deles é acionado antes do seu consentimento; noutros locais carregam com a página. Pode recusar a qualquer momento."] },
-      { heading: "Quem mais os vê", body: [
-        "A Vercel aloja este site e processa os pedidos do seu navegador, incluindo o seu endereço IP.",
-        "A Hostinger aloja o nosso sistema de conteúdos, que guarda as mensagens do formulário, e encaminha o e-mail de notificação.",
-        "A Google e a Meta recebem os dados descritos acima. O Google Workspace assegura o nosso correio eletrónico.",
-        "Esta é a lista completa. Não partilhamos os seus dados com mais ninguém, salvo imposição legal."] },
-      { heading: "Onde são tratados", body: [
-        "Os nossos escritórios ficam no Egito, nos Emirados e na Arábia Saudita, e os serviços acima operam internacionalmente, pelo que os seus dados são tratados fora do seu país. A Google, a Meta e a Vercel aplicam cláusulas contratuais-tipo às transferências para fora da UE e do Reino Unido."] },
-      { heading: "O que pode pedir", body: [
-        "Pode pedir uma cópia do que temos, a sua retificação ou o seu apagamento. Pode opor-se ao rastreio analítico e publicitário e retirar o consentimento quando quiser.",
-        "Escreva para bendary@globaluntoldstory.com e responderemos em trinta dias. Se estiver na UE ou no Reino Unido e não ficar satisfeito, pode apresentar queixa à autoridade nacional de proteção de dados."] },
-      { heading: "Menores", body: [
-        "Este site destina-se a quem contrata trabalhos de produção. Não se dirige a crianças e não recolhemos conscientemente dados de pessoas com menos de dezasseis anos."] },
+        "A The Untold Story é um estúdio de produção de cinema, vídeo e conteúdo, com escritórios na Egyptian Media Production City, em Business Bay (Dubai) e em Jidá. Somos os responsáveis pelo tratamento dos dados descritos aqui.",
+        "Para qualquer dúvida sobre esta política, escreva para bendary@globaluntoldstory.com."] },
+      { heading: "O que você nos fornece", body: [
+        "O formulário de contato pede seu nome, e-mail, telefone, o serviço de seu interesse e sua mensagem. Apenas o nome, o e-mail e a mensagem são obrigatórios.",
+        "Usamos esses dados para responder a você e planejar o trabalho sobre o qual você nos escreveu. Não os vendemos nem os usamos para comunicações comerciais que você não pediu.",
+        "Sua solicitação chega até nós por e-mail e fica guardada no nosso sistema de projetos para que possamos retomar a conversa. Mantemos as solicitações por três anos e depois as excluímos."] },
+      { heading: "O que é coletado automaticamente", body: [
+        "Usamos o Google Analytics 4 para entender quais páginas são lidas e como as pessoas chegam até aqui. Ele registra as páginas visualizadas, uma localização aproximada no nível do país, o dispositivo, o navegador e o site de origem. O Google recebe esses dados na qualidade de operador.",
+        "Usamos o pixel da Meta para medir se nossa publicidade chega ao público certo. Ele registra as páginas visualizadas e pode associá-las a uma conta da Meta se você estiver conectado.",
+        "Na União Europeia e no Reino Unido, nenhum deles é ativado antes do seu consentimento; nos demais lugares, eles carregam com a página. Você pode recusar a qualquer momento."] },
+      { heading: "Quem mais tem acesso", body: [
+        "A Vercel hospeda este site e processa as solicitações do seu navegador, incluindo seu endereço IP.",
+        "A Hostinger hospeda nosso sistema de conteúdo, que guarda as mensagens do formulário, e encaminha o e-mail de notificação.",
+        "O Google e a Meta recebem os dados descritos acima. O Google Workspace cuida do nosso e-mail.",
+        "Esta é a lista completa. Não compartilhamos seus dados com mais ninguém, exceto quando a lei exigir."] },
+      { heading: "Onde os dados são tratados", body: [
+        "Nossos escritórios ficam no Egito, nos Emirados Árabes Unidos e na Arábia Saudita, e os serviços acima operam internacionalmente, por isso seus dados são tratados fora do seu país. O Google, a Meta e a Vercel aplicam cláusulas contratuais-padrão às transferências para fora da UE e do Reino Unido."] },
+      { heading: "O que você pode pedir", body: [
+        "Você pode pedir uma cópia dos dados que temos, a correção ou a exclusão deles. Também pode se opor ao rastreamento para análise e publicidade e retirar seu consentimento quando quiser.",
+        "Escreva para bendary@globaluntoldstory.com e responderemos em até trinta dias. Se você estiver na UE ou no Reino Unido e não ficar satisfeito, pode apresentar uma reclamação à autoridade nacional de proteção de dados."] },
+      { heading: "Menores de idade", body: [
+        "Este site é destinado a quem contrata trabalhos de produção. Ele não é voltado para crianças, e não coletamos intencionalmente dados de pessoas com menos de dezesseis anos."] },
       { heading: "Alterações", body: [
-        "Quando esta política mudar, atualizamos a data no topo. Alterações relevantes serão anunciadas no próprio site."] },
+        "Quando esta política mudar, atualizaremos a data no topo. Alterações relevantes serão anunciadas no próprio site."] },
     ],
   },
   terms: {
     eyebrow: "Termos",
-    title: "Termos de utilização",
+    title: "Termos de uso",
     updated: "Última atualização",
     intro:
-      "Estes termos abrangem a sua utilização de globaluntoldstory.com. Não abrangem os trabalhos de produção, regidos pelo contrato assinado para cada projeto.",
+      "Estes termos tratam do seu uso de globaluntoldstory.com. Eles não se aplicam aos trabalhos de produção, que são regidos pelo contrato assinado para cada projeto.",
     sections: [
-      { heading: "Utilizar este site", body: [
-        "Pode ler este site e partilhar as suas ligações para qualquer fim lícito.",
-        "Não pode copiá-lo integralmente, extraí-lo a um ritmo que o degrade para os outros, tentar aceder a partes para as quais não lhe foi dado acesso, nem apresentá-lo como trabalho seu."] },
+      { heading: "Uso deste site", body: [
+        "Você pode ler este site e compartilhar seus links para qualquer finalidade lícita.",
+        "Você não pode copiá-lo integralmente, extrair dados dele em um ritmo que o prejudique para os outros, tentar acessar áreas às quais não recebeu acesso nem apresentá-lo como trabalho seu."] },
       { heading: "Os trabalhos apresentados", body: [
-        "Os filmes, fotografias, campanhas e textos deste site pertencem à The Untold Story ou aos clientes que os encomendaram. Os nomes e logótipos dos clientes pertencem-lhes e surgem aqui para identificar trabalhos que produzimos.",
-        "Nada aqui lhe concede licença para reutilizar qualquer um deles. Se quiser, pergunte-nos."] },
-      { heading: "Um pedido não é um contrato", body: [
-        "Enviar o formulário inicia uma conversa. Não cria um acordo, não reserva datas nem fixa preços. O trabalho começa quando ambas as partes assinam uma proposta.",
-        "Valores, prazos ou disponibilidades referidos neste site são indicativos e dependem das especificidades de cada projeto."] },
-      { heading: "Rigor", body: [
-        "Mantemos o site atualizado, mas os trabalhos, as descrições de serviços e a disponibilidade mudam. Não garantimos que tudo esteja completo ou atualizado no momento em que o lê."] },
-      { heading: "Ligações externas", body: [
-        "Quando ligamos a outros sites — redes sociais, clientes, parceiros — não controlamos o que publicam nem somos responsáveis por isso."] },
+        "Os filmes, fotografias, campanhas e textos deste site pertencem à The Untold Story ou aos clientes que os encomendaram. Os nomes e logotipos dos clientes pertencem a eles e aparecem aqui para identificar trabalhos que produzimos.",
+        "Nada aqui concede a você licença para reutilizar qualquer um deles. Se quiser, pergunte para nós."] },
+      { heading: "Uma solicitação não é um contrato", body: [
+        "Enviar o formulário inicia uma conversa. Isso não cria um acordo, não reserva datas nem fixa preços. O trabalho começa quando as duas partes assinam uma proposta.",
+        "Valores, prazos ou disponibilidades mencionados neste site são indicativos e dependem das particularidades de cada projeto."] },
+      { heading: "Precisão", body: [
+        "Mantemos o site atualizado, mas os trabalhos, as descrições dos serviços e a disponibilidade mudam. Não garantimos que tudo esteja completo ou atualizado no momento em que você lê."] },
+      { heading: "Links externos", body: [
+        "Quando incluímos links para outros sites — redes sociais, clientes, parceiros —, não controlamos o que eles publicam nem somos responsáveis por isso."] },
       { heading: "Responsabilidade", body: [
-        "Disponibilizamos este site tal como está. Na medida do permitido por lei, não respondemos por perdas decorrentes da sua utilização ou da impossibilidade de lhe aceder.",
-        "Nada do exposto limita a responsabilidade por morte, danos pessoais ou dolo."] },
+        "Disponibilizamos este site no estado em que se encontra. Na medida permitida por lei, não respondemos por perdas decorrentes do seu uso ou da impossibilidade de acessá-lo.",
+        "Nada do que foi dito acima limita a responsabilidade por morte, danos pessoais ou dolo."] },
       { heading: "Lei aplicável", body: [
-        "Estes termos regem-se pelas leis da República Árabe do Egito, sendo os seus tribunais competentes para os litígios que deles resultem."] },
+        "Estes termos são regidos pelas leis da República Árabe do Egito, cujos tribunais são competentes para os litígios decorrentes deles."] },
     ],
   },
   cookies: {
@@ -797,24 +797,24 @@ const PT: Record<LegalKey, LegalDoc> = {
     title: "Política de cookies",
     updated: "Última atualização",
     intro:
-      "Esta página enumera todos os cookies e tecnologias semelhantes usados pelo site, para que serve cada um e como desativar os opcionais.",
+      "Esta página lista todos os cookies e tecnologias semelhantes usados pelo site, para que serve cada um e como desativar os opcionais.",
     sections: [
-      { heading: "O que definimos nós", body: [
-        "A sua escolha de idioma está no endereço que está a ler — /pt para português, sem prefixo para inglês — e não num cookie.",
-        "O formulário de contacto emite a cada visitante um token de curta duração, para distinguirmos uma pessoa de um script automático. Não contém nada sobre si e expira rapidamente.",
-        "A sua resposta ao aviso de consentimento fica guardada localmente no navegador, para não voltarmos a perguntar em cada visita."] },
+      { heading: "O que nós definimos", body: [
+        "Sua escolha de idioma fica no endereço que você está lendo — /pt para português, sem prefixo para inglês — e não em um cookie.",
+        "O formulário de contato emite a cada visitante um token de curta duração, para distinguirmos uma pessoa de um script automatizado. Ele não contém nada sobre você e expira rapidamente.",
+        "Sua resposta ao aviso de consentimento fica salva localmente no navegador, para não perguntarmos de novo a cada visita."] },
       { heading: "Google Analytics", body: [
-        "ID de medição G-G38ZL9GYXF. Define _ga e _ga_* para contar visitas e distinguir quem regressa de quem chega pela primeira vez. Duram até dois anos.",
-        "Isto diz-nos que trabalhos e que artigos são realmente lidos. Não o identifica pelo nome."] },
+        "ID de medição G-G38ZL9GYXF. Define _ga e _ga_* para contar visitas e distinguir quem volta de quem chega pela primeira vez. Duram até dois anos.",
+        "Isso nos mostra quais trabalhos e artigos são realmente lidos. Não identifica você pelo nome."] },
       { heading: "Pixel da Meta", body: [
-        "ID do pixel 780471777947136. Define _fbp e lê o parâmetro _fbc quando chega através de um anúncio da Meta. Dura cerca de três meses.",
-        "Mede se a nossa publicidade chega a pessoas interessadas. Se tiver sessão iniciada no Facebook ou no Instagram no mesmo navegador, a Meta pode associar a visita a essa conta."] },
+        "ID do pixel 780471777947136. Define _fbp e lê o parâmetro _fbc quando você chega por um anúncio da Meta. Dura cerca de três meses.",
+        "Mede se nossa publicidade chega a pessoas interessadas. Se você estiver conectado ao Facebook ou ao Instagram no mesmo navegador, a Meta pode associar a visita a essa conta."] },
       { heading: "Como desativá-los", body: [
-        "Na União Europeia e no Reino Unido nada é acionado antes do seu consentimento: basta recusar.",
-        "Qualquer navegador pode bloquear ou apagar cookies — procure Privacidade nas definições. Bloqueá-los não impede o site de funcionar: nada aqui precisa de um cookie.",
-        "A Google publica um suplemento de desativação do Analytics em tools.google.com/dlpage/gaoptout. Os controlos publicitários da Meta estão nas definições da sua conta."] },
+        "Na União Europeia e no Reino Unido, nada é ativado antes do seu consentimento: basta recusar.",
+        "Qualquer navegador pode bloquear ou apagar cookies — procure Privacidade nas configurações. Bloqueá-los não impede o site de funcionar: nada aqui depende de um cookie.",
+        "O Google oferece um complemento para desativar o Analytics em tools.google.com/dlpage/gaoptout. Os controles de publicidade da Meta ficam nas configurações da sua conta."] },
       { heading: "Alterações", body: [
-        "Se acrescentarmos ou removermos uma etiqueta, esta página muda com ela e a data no topo avança."] },
+        "Se adicionarmos ou removermos uma tag, esta página muda junto, e a data no topo é atualizada."] },
     ],
   },
 };
