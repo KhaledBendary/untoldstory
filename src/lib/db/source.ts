@@ -6,6 +6,7 @@ import {
 import {
   localizeService, localizeProject, localizePost, localizePostCard, localizeSingleton,
 } from "@/lib/db/localize";
+import { localizeMediaUrls } from "@/lib/media-urls";
 
 /**
  * The site's data, served from the new database in the exact shape the Laravel
@@ -36,7 +37,10 @@ const store = ((globalThis as unknown as Record<symbol, Map<string, Entry>>)[CAC
 function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
   const hit = store.get(key);
   if (hit && Date.now() - hit.at < TTL_MS) return hit.value as Promise<T>;
-  const value = load().catch((e) => { store.delete(key); throw e; }); // never cache a failure
+  // Old image addresses on api.globaluntoldstory.com → the copies shipped with the site.
+  const value = load()
+    .then((v) => localizeMediaUrls(v))
+    .catch((e) => { store.delete(key); throw e; }); // never cache a failure
   store.set(key, { at: Date.now(), value });
   return value;
 }

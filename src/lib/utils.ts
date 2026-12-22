@@ -1,4 +1,5 @@
 import type { Service, PortfolioItem, BlogPost } from '@/types/api';
+import { LOCAL_MEDIA, localMediaUrl } from '@/lib/media-urls';
 
 // Asset URLs (images, storage files) always point at the upstream API domain
 // directly — <img>/<Image> requests aren't subject to CORS, so no proxying
@@ -72,7 +73,7 @@ function resolveImageUrl(url: string, fallback: string = '/images/hero-giza-pyra
   
   // If it's already a valid URL (http/https), return it
   if (url.startsWith('http://') || url.startsWith('https://')) {
-    return url;
+    return localMediaUrl(url);
   }
   
   // If it starts with /, it's already an absolute path
@@ -81,6 +82,9 @@ function resolveImageUrl(url: string, fallback: string = '/images/hero-giza-pyra
   }
   
   // If it's a Laravel storage path (like storage/images/...), prepend the asset base URL
+  if (url.startsWith('storage/media/') && LOCAL_MEDIA.has(url.slice('storage/media/'.length))) {
+    return `/${url}`;
+  }
   if (url.startsWith('storage/')) {
     return `${ASSET_BASE_URL}/${url}`;
   }
