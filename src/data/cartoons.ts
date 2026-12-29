@@ -58,15 +58,6 @@ export const CARTOONS: readonly Cartoon[] = [
     frameAlts: ["The blue genie", "The boy in the hat", "The ring"],
   },
   {
-    slug: "rasol-allah-pbuh",
-    name: "RASOL ALLAH-PBUH-",
-    nameAr: "إنه رسول الله ﷺ",
-    glow: ["#CF8238", "#2192BC"],
-    file: "rasol-allah-pbuh",
-    posterAlt: "Poster of the cartoon Rasol Allah (PBUH): three men of an old desert town at sunset, under the Arabic title",
-    frameAlts: ["A man of the town in a turban and a blue shawl", "A man of the town in a green robe", "A mud-brick arch and palm leaves"],
-  },
-  {
     slug: "noah-and-nour",
     name: "NOAH AND NOUR",
     nameAr: "نوح ونور",
