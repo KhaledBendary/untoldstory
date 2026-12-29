@@ -6,6 +6,7 @@ import { INDEXABLE_LOCALES, LOCALE_TAGS, DEFAULT_LOCALE, localizedPath } from "@
 import { absoluteUrl } from "@/lib/seo";
 import { isSlugSafe } from "@/lib/db/localize";
 import { LEGAL_UPDATED } from "@/data/legal";
+import { CARTOONS, CARTOONS_PATH, cartoonPath, isIndexableCartoon } from "@/data/cartoons";
 
 /**
  * The set of real, indexable routes, gathered once.
@@ -127,6 +128,13 @@ async function collectRoutesUncached(): Promise<SitemapRoute[]> {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    // Only the section itself: a cartoon joins once its story is written.
+    { path: CARTOONS_PATH, changeFrequency: "monthly", priority: 0.7 },
+    ...CARTOONS.filter(isIndexableCartoon).map((cartoon) => ({
+      path: cartoonPath(cartoon),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
     {
       path: "/about",
       lastModified: singletonDates.about ?? newestProject,

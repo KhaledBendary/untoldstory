@@ -5,6 +5,7 @@ import { createContext, useContext, useMemo, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { DEFAULT_LOCALE, isLocale, isSlugSafe, localeDir, localizedPath } from '@/lib/i18n';
 import { resolveDetailPath } from '@/lib/legacy-redirects';
+import { CARTOONS_PATH } from '@/lib/cartoons-path';
 
 /** A detail page's own per-locale slug map, registered so switching language
  * there lands on THAT locale's own slug instead of reusing the current one
@@ -104,6 +105,9 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
       const slug = raw && isSlugSafe(raw) ? raw : slugOverride.canonicalSlug;
       return localizedPath(`${slugOverride.basePath}/${slug}`, code);
     }
+
+    // The cartoon pages keep the same address in every language.
+    if (bare === CARTOONS_PATH || bare.startsWith(`${CARTOONS_PATH}/`)) return localizedPath(bare, code);
 
     // SSR fallback: resolve slug for `code` from static slug dictionary
     const resolved = resolveDetailPath(bare, code);

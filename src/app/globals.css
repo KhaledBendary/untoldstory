@@ -130,9 +130,39 @@ html[dir="rtl"] .font-display {
 html[dir="rtl"] .heading-ar-spacious {
   line-height: 1.7;
 }
-/* Fixed menu title size (overrides responsive text-[8vw]/sm/md/lg). */
-.menu-title-3rem {
-  font-size: 3rem;
+/*
+ * The menu fits the height of the window, so the last link is never cut off on
+ * a short laptop screen: the seven rows share what is left between the header
+ * and the contact line, up to the full size on a tall screen.
+ */
+.menu-list {
+  --menu-max: min(3rem, 11vw);
+  --menu-pad: clamp(4px, 1svh, 12px);
+  --menu-line: 1;
+}
+@media (min-width: 640px) {
+  .menu-list {
+    --menu-max: 3.75rem;
+  }
+}
+@media (min-width: 768px) {
+  .menu-list {
+    --menu-max: 4.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .menu-list {
+    --menu-max: 6rem;
+  }
+}
+html[dir="rtl"] .menu-list {
+  --menu-line: 1.2;
+}
+.menu-row {
+  padding-block: var(--menu-pad);
+}
+.menu-title {
+  font-size: min(var(--menu-max), max(1.75rem, calc(((100svh - 12rem) / 7 - 2 * var(--menu-pad) - 1px) / var(--menu-line))));
 }
 html[dir="rtl"] .font-mono2 {
   font-family: var(--font-alexandria), var(--font-jetbrains), monospace;

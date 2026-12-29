@@ -196,7 +196,16 @@
     "Jeddah": "جدة",
     "Egyptian Media Production City": "مدينة الإنتاج الإعلامي المصرية",
     "Business Bay, Dubai, UAE": "الخليج التجاري، دبي، الإمارات",
-    "Content": "محتوى"
+    "Content": "محتوى",
+    "Cartoons": "الكرتون",
+    "Cartoons & Animation": "الكرتون والرسوم المتحركة",
+    "All cartoons": "كل أعمال الكرتون",
+    "Previous cartoon": "الكرتون السابق",
+    "Next cartoon": "الكرتون التالي",
+    "Characters & frames": "الشخصيات والمشاهد",
+    "See the cartoons": "شاهد أعمال الكرتون",
+    "Style": "الأسلوب",
+    "Language": "اللغة"
   },
   "de": {
     "Home": "Startseite",
@@ -425,7 +434,16 @@
     "Mehrsprachige Lieferung, Kampagnenanpassungen, Verteilung und Leistungsunterstützung.": "Mehrsprachige Auslieferung, Kampagnenanpassungen, Distribution und Performance-Support.",
     "Starten, testen, optimieren und fertige Inhalte in messbare Publikums- und Geschäftsdynamik umwandeln.": "Starten, testen, optimieren und fertige Inhalte in messbare Reichweite und Geschäftserfolg verwandeln.",
     "Gewinnende Ideen über Plattformen, Formate, Märkte und Sprachen hinweg erweitern, ohne kreative Konsistenz zu verlieren.": "Erfolgreiche Ideen auf Plattformen, Formate, Märkte und Sprachen ausweiten, ohne die kreative Konsistenz zu verlieren.",
-    "Production cycle": "Produktionszyklus"
+    "Production cycle": "Produktionszyklus",
+    "Cartoons": "Trickfilme",
+    "Cartoons & Animation": "Trickfilm & Animation",
+    "All cartoons": "Alle Trickfilme",
+    "Previous cartoon": "Vorheriger Trickfilm",
+    "Next cartoon": "Nächster Trickfilm",
+    "Characters & frames": "Figuren & Szenenbilder",
+    "See the cartoons": "Trickfilme ansehen",
+    "Style": "Stil",
+    "Language": "Sprache"
   },
   "es": {
     "Home": "Inicio",
@@ -655,7 +673,16 @@
     "Lanzar, probar, optimizar y convertir contenido terminado en impulso medible de audiencia y negocio.": "Lanzar, probar, optimizar y convertir el contenido terminado en un impulso medible para la audiencia y el negocio.",
     "Expandir ideas ganadoras a través de plataformas, formatos, mercados e idiomas sin perder consistencia creativa.": "Ampliar las ideas exitosas a otras plataformas, formatos, mercados e idiomas sin perder la coherencia creativa.",
     "CEO y Fundador": "CEO y fundador",
-    "Production cycle": "Ciclo de producción"
+    "Production cycle": "Ciclo de producción",
+    "Cartoons": "Animación",
+    "Cartoons & Animation": "Dibujos animados y animación",
+    "All cartoons": "Todos los dibujos animados",
+    "Previous cartoon": "Animación anterior",
+    "Next cartoon": "Animación siguiente",
+    "Characters & frames": "Personajes y fotogramas",
+    "See the cartoons": "Ver las animaciones",
+    "Style": "Estilo",
+    "Language": "Idioma"
   },
   "fr": {
     "Home": "Accueil",
@@ -889,7 +916,16 @@
     "Bureau d'Arabie Saoudite": "Bureau d'Arabie saoudite",
     "Djeddah, Arabie Saoudite": "Djeddah, Arabie saoudite",
     "PDG et Fondateur": "PDG et fondateur",
-    "Production cycle": "Cycle de production"
+    "Production cycle": "Cycle de production",
+    "Cartoons": "Animation",
+    "Cartoons & Animation": "Dessins animés et animation",
+    "All cartoons": "Tous les dessins animés",
+    "Previous cartoon": "Dessin animé précédent",
+    "Next cartoon": "Dessin animé suivant",
+    "Characters & frames": "Personnages et images",
+    "See the cartoons": "Voir les dessins animés",
+    "Style": "Style",
+    "Language": "Langue"
   },
   "it": {
     "Home": "Home",
@@ -1103,7 +1139,16 @@
     "The Untold Story team at the pyramids of Giza, Egypt": "Il team di The Untold Story alle piramidi di Giza, Egitto",
     "Nouran is unavailable right now, please try again": "Nouran non è disponibile in questo momento, riprova",
     "The Untold Story delivers the full production cycle": "The Untold Story segue l'intero ciclo di produzione",
-    "Production cycle": "Ciclo di produzione"
+    "Production cycle": "Ciclo di produzione",
+    "Cartoons": "Animazione",
+    "Cartoons & Animation": "Cartoni animati e animazione",
+    "All cartoons": "Tutti i cartoni animati",
+    "Previous cartoon": "Cartone animato precedente",
+    "Next cartoon": "Cartone animato successivo",
+    "Characters & frames": "Personaggi e fotogrammi",
+    "See the cartoons": "Guarda i cartoni animati",
+    "Style": "Stile",
+    "Language": "Lingua"
   },
   "pt": {
     "Home": "Início",
@@ -1340,7 +1385,16 @@
     "Mais Páginas": "Mais páginas",
     "Nosso Portfólio": "Nosso portfólio",
     "Cidade de Produção de Mídia do Egito, Egito": "Egyptian Media Production City, Egito",
-    "CEO e Fundador": "CEO e fundador"
+    "CEO e Fundador": "CEO e fundador",
+    "Cartoons": "Animação",
+    "Cartoons & Animation": "Desenhos animados e animação",
+    "All cartoons": "Todos os desenhos animados",
+    "Previous cartoon": "Desenho animado anterior",
+    "Next cartoon": "Próximo desenho animado",
+    "Characters & frames": "Personagens e cenas",
+    "See the cartoons": "Ver os desenhos animados",
+    "Style": "Estilo",
+    "Language": "Idioma"
   },
   "tr": {
     "Home": "Ana Sayfa",
@@ -1578,7 +1632,16 @@
     "Ölçekle": "Ölçeklendirme",
     "Kazanan fikirleri platformlar, formatlar, pazarlar ve diller arasında yaratıcı tutarlılığı kaybetmeden genişlet.": "Başarılı fikirlerin yaratıcı tutarlılık kaybedilmeden platformlara, formatlara, pazarlara ve dillere yayılması.",
     "Daha Fazla Sayfa": "Diğer sayfalar",
-    "Mısır Medya Üretim Şehri, Mısır": "Egyptian Media Production City, Mısır"
+    "Mısır Medya Üretim Şehri, Mısır": "Egyptian Media Production City, Mısır",
+    "Cartoons": "Çizgi film",
+    "Cartoons & Animation": "Çizgi film ve animasyon",
+    "All cartoons": "Tüm çizgi filmler",
+    "Previous cartoon": "Önceki çizgi film",
+    "Next cartoon": "Sonraki çizgi film",
+    "Characters & frames": "Karakterler ve kareler",
+    "See the cartoons": "Çizgi filmleri gör",
+    "Style": "Tarz",
+    "Language": "Dil"
   },
   "ru": {
     "Home": "Главная",
@@ -1821,7 +1884,16 @@
     "The Untold Story — это студия полного цикла кино и видеопроизводства в Египте и странах Ближнего Востока и Северной Африки.": "The Untold Story — студия полного цикла кино- и видеопроизводства в Египте и регионе MENA.",
     "Больше страниц": "Другие страницы",
     "Город производства медиа в Египте, Египет": "Egyptian Media Production City, Египет",
-    "Бизнес-Бэй, Дубай, ОАЭ": "Business Bay, Дубай, ОАЭ"
+    "Бизнес-Бэй, Дубай, ОАЭ": "Business Bay, Дубай, ОАЭ",
+    "Cartoons": "Анимация",
+    "Cartoons & Animation": "Мультфильмы и анимация",
+    "All cartoons": "Все мультфильмы",
+    "Previous cartoon": "Предыдущий мультфильм",
+    "Next cartoon": "Следующий мультфильм",
+    "Characters & frames": "Персонажи и кадры",
+    "See the cartoons": "Смотреть мультфильмы",
+    "Style": "Стиль",
+    "Language": "Язык"
   },
   "zh": {
     "Home": "首页",
@@ -2036,7 +2108,16 @@
     "Nouran is unavailable right now, please try again": "Nouran 暂时无法回复，请稍后再试",
     "The Untold Story delivers the full production cycle": "The Untold Story 提供完整制作流程服务",
     "The Untold Story a full-service film and video production studio in Egypt and MENA.": "The Untold Story 是一家立足埃及及中东和北非地区的全方位影视与视频制作工作室。",
-    "Production cycle": "制作流程"
+    "Production cycle": "制作流程",
+    "Cartoons": "动画",
+    "Cartoons & Animation": "卡通与动画",
+    "All cartoons": "全部动画",
+    "Previous cartoon": "上一部动画",
+    "Next cartoon": "下一部动画",
+    "Characters & frames": "角色与画面",
+    "See the cartoons": "查看动画作品",
+    "Style": "风格",
+    "Language": "语言"
   },
   "en": {
     "Home": "Home",
@@ -2289,7 +2370,16 @@
     "Nouran is unavailable right now, please try again": "Nouranは現在応答できません。もう一度お試しください",
     "The Untold Story delivers the full production cycle": "The Untold Storyは制作の全工程を担います",
     "The Untold Story a full-service film and video production studio in Egypt and MENA.": "The Untold Storyは、エジプトと中東・北アフリカを拠点とする、映画・映像のフルサービス制作スタジオです。",
-    "Production cycle": "制作サイクル"
+    "Production cycle": "制作サイクル",
+    "Cartoons": "アニメ",
+    "Cartoons & Animation": "アニメーション作品",
+    "All cartoons": "すべてのアニメ作品",
+    "Previous cartoon": "前の作品",
+    "Next cartoon": "次の作品",
+    "Characters & frames": "キャラクターと場面",
+    "See the cartoons": "作品を見る",
+    "Style": "スタイル",
+    "Language": "言語"
   },
   "ko": {
     "Home": "홈",
@@ -2503,7 +2593,16 @@
     "The Untold Story team at the pyramids of Giza, Egypt": "이집트 기자 피라미드의 The Untold Story 팀",
     "Nouran is unavailable right now, please try again": "Nouran이 지금은 응답할 수 없습니다. 다시 시도해 주세요",
     "The Untold Story delivers the full production cycle": "The Untold Story는 제작의 전 과정을 책임집니다",
-    "Production cycle": "제작 과정"
+    "Production cycle": "제작 과정",
+    "Cartoons": "애니메이션",
+    "Cartoons & Animation": "애니메이션 작품",
+    "All cartoons": "모든 애니메이션",
+    "Previous cartoon": "이전 작품",
+    "Next cartoon": "다음 작품",
+    "Characters & frames": "캐릭터와 장면",
+    "See the cartoons": "작품 보기",
+    "Style": "스타일",
+    "Language": "언어"
   },
   "pl": {
     "Home": "Start",
@@ -2717,7 +2816,16 @@
     "The Untold Story team at the pyramids of Giza, Egypt": "Zespół The Untold Story przy piramidach w Gizie, Egipt",
     "Nouran is unavailable right now, please try again": "Nouran jest teraz niedostępna, spróbuj ponownie",
     "The Untold Story delivers the full production cycle": "The Untold Story realizuje pełny cykl produkcji",
-    "Production cycle": "Cykl produkcji"
+    "Production cycle": "Cykl produkcji",
+    "Cartoons": "Animacje",
+    "Cartoons & Animation": "Kreskówki i animacje",
+    "All cartoons": "Wszystkie kreskówki",
+    "Previous cartoon": "Poprzednia kreskówka",
+    "Next cartoon": "Następna kreskówka",
+    "Characters & frames": "Postacie i kadry",
+    "See the cartoons": "Zobacz kreskówki",
+    "Style": "Styl",
+    "Language": "Język"
   },
   "sw": {
     "Home": "Nyumbani",
@@ -2931,6 +3039,15 @@
     "The Untold Story team at the pyramids of Giza, Egypt": "Timu ya The Untold Story kwenye piramidi za Giza, Misri",
     "Nouran is unavailable right now, please try again": "Nouran hapatikani kwa sasa, tafadhali jaribu tena",
     "The Untold Story delivers the full production cycle": "The Untold Story hutoa mzunguko kamili wa uzalishaji",
-    "Production cycle": "Mzunguko wa uzalishaji"
+    "Production cycle": "Mzunguko wa uzalishaji",
+    "Cartoons": "Katuni",
+    "Cartoons & Animation": "Katuni na uhuishaji",
+    "All cartoons": "Katuni zote",
+    "Previous cartoon": "Katuni iliyotangulia",
+    "Next cartoon": "Katuni inayofuata",
+    "Characters & frames": "Wahusika na picha",
+    "See the cartoons": "Tazama katuni",
+    "Style": "Mtindo",
+    "Language": "Lugha"
   }
 }

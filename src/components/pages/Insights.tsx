@@ -12,6 +12,7 @@ import type { BlogPost } from '@/types/api';
 import { useLanguage } from '../LanguageContext';
 import { usePageData } from '@/hooks/usePageData';
 import { getInsightsData } from '@/lib/page-data';
+import CartoonsBanner from './CartoonsBanner';
 
 export default function Insights({ initialData, initialLocale }: { initialData: BlogPost[] | null; initialLocale: string }) {
   const { locale, t } = useLanguage();
@@ -44,6 +45,8 @@ export default function Insights({ initialData, initialLocale }: { initialData: 
           {t('Production insights, practical guides and field notes from film, commercials, documentaries and on-ground work in Egypt and MENA.')}
         </p>
       </section>
+
+      <CartoonsBanner />
 
       <section className="px-5 md:px-10 pb-24 md:pb-36">
         {/* Featured */}

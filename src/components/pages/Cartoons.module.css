@@ -1,0 +1,362 @@
+/*
+ * The cartoon showreel and the cartoon pages.
+ *
+ * Every size comes from the height of the window, so the title, the poster and
+ * the dots fit on one screen, from a short laptop window to a tall phone.
+ */
+.reel {
+  --pad: clamp(94px, 13svh, 120px);
+  --name: clamp(26px, min(3.9vw, 6.4svh), 72px);
+  --poster-w: max(170px, min(calc((100svh - var(--pad) - var(--name) - 112px) * 0.5625), 40vw, 560px));
+  --poster-h: calc(var(--poster-w) / 0.5625);
+  --offset: clamp(calc(var(--poster-w) * 1.16), 29.4vw, calc(var(--poster-w) * 1.6));
+  --light: 78vw;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 100svh;
+  padding-top: var(--pad);
+  padding-bottom: 10px;
+}
+
+/* The lights fade out before the footer, so no edge shows there. */
+.lights {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 74%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 74%, transparent 100%);
+}
+
+.light {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--light);
+  height: var(--light);
+  margin: calc(var(--light) / -2) 0 0 calc(var(--light) / -2);
+  transition: transform 1.6s cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+/* Behind the middle poster. */
+.halo {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--pad) + var(--name) + 48px + var(--poster-h) / 2);
+  width: calc(var(--poster-w) * 4);
+  height: calc(var(--poster-h) * 1.9);
+  margin: calc(var(--poster-h) * -0.95) 0 0 calc(var(--poster-w) * -2);
+}
+
+.colour {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.3s ease;
+}
+
+.colourOn {
+  opacity: 1;
+}
+
+.heading {
+  position: relative;
+  z-index: 2;
+  padding-inline: 20px;
+  text-align: center;
+}
+
+.names {
+  position: relative;
+  height: var(--name);
+  margin-top: 10px;
+}
+
+.name {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  font-size: var(--name);
+  line-height: 1;
+  white-space: nowrap;
+  word-spacing: 0.1em;
+  opacity: 0;
+  transition: opacity 0.45s ease, transform 0.85s cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+.nameOn {
+  opacity: 1;
+}
+
+/* Above the dots: on a phone the arrows stand in the same row. */
+.stage {
+  position: relative;
+  z-index: 3;
+  height: var(--poster-h);
+  margin-top: 22px;
+  touch-action: pan-y;
+}
+
+.card {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  display: block;
+  width: var(--poster-w);
+  height: 100%;
+  margin-left: calc(var(--poster-w) / -2);
+  overflow: hidden;
+  border-radius: clamp(24px, calc(var(--poster-w) * 0.115), 44px);
+  transition: transform 0.85s cubic-bezier(0.22, 0.8, 0.24, 1), opacity 0.6s ease;
+}
+
+.card img {
+  transition: transform 1.2s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+@media (hover: hover) {
+  .cardOn:hover img {
+    transform: scale(1.04);
+  }
+}
+
+.card:focus-visible,
+.arrow:focus-visible,
+.dot:focus-visible {
+  outline: 3px solid #fafafa;
+  outline-offset: 4px;
+}
+
+.arrow {
+  position: absolute;
+  z-index: 20;
+  top: 50%;
+  display: grid;
+  width: 72px;
+  height: 72px;
+  margin-top: -36px;
+  place-items: center;
+  border: 1.5px solid rgba(255, 255, 255, 0.34);
+  border-radius: 50%;
+  color: #fafafa;
+  background: rgba(255, 255, 255, 0.12);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: background-color 0.3s ease;
+}
+
+.arrow:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.arrowLeft {
+  left: clamp(12px, 1.8vw, 28px);
+}
+
+.arrowRight {
+  right: clamp(12px, 1.8vw, 28px);
+}
+
+.dots {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  height: 44px;
+  margin-top: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.dot {
+  display: grid;
+  height: 44px;
+  padding: 0 5px;
+  place-items: center;
+}
+
+.dot span {
+  display: block;
+  width: 16px;
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.3);
+  transition: width 0.6s cubic-bezier(0.22, 0.8, 0.24, 1), background-color 0.6s ease;
+}
+
+.dotOn span {
+  width: 52px;
+  background: #fafafa;
+}
+
+/* Arabic letters rise above and drop below the line: give the title more room. */
+.names .name.nameAr {
+  top: -0.25em;
+  bottom: -0.25em;
+  line-height: 1.5;
+}
+
+/* A tablet held upright: bring the poster nearer the middle of the screen. */
+@media (min-width: 768px) and (orientation: portrait) {
+  .reel {
+    --pad: clamp(94px, 17svh, 240px);
+  }
+}
+
+@media (max-width: 767px) {
+  .reel {
+    --pad: 112px;
+    --name: clamp(22px, 6.2vw, 34px);
+    --poster-w: max(170px, min(calc((100svh - var(--pad) - var(--name) - 128px) * 0.5625), 74vw));
+    --offset: calc(var(--poster-w) * 0.81 + 18px);
+    --light: 170vw;
+  }
+
+  /* Next to the dots, clear of the chat and WhatsApp buttons. */
+  .arrow {
+    top: calc(100% + 32px);
+    width: 44px;
+    height: 44px;
+    margin-top: -22px;
+  }
+
+  .arrowLeft {
+    left: calc(50% - 108px);
+  }
+
+  .arrowRight {
+    right: calc(50% - 108px);
+  }
+
+  .dot {
+    padding: 0 4px;
+  }
+
+  .dot span {
+    width: 10px;
+  }
+
+  .dotOn span {
+    width: 36px;
+  }
+}
+
+/* The cartoon's own page, and the entrance on the Insights page. */
+.page {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.glow {
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  isolation: isolate;
+  overflow: hidden;
+  background: #101010;
+}
+
+.bannerGlowStart {
+  left: -60%;
+  top: -40%;
+  width: 150%;
+}
+
+.bannerGlowEnd {
+  right: -60%;
+  bottom: -30%;
+  width: 150%;
+}
+
+.bannerPosters {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  height: 220px;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 12px;
+}
+
+.bannerMiddle,
+.bannerSide {
+  position: relative;
+  display: block;
+  flex: none;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+}
+
+.bannerMiddle {
+  width: 140px;
+  border-radius: 20px;
+}
+
+.bannerSide {
+  width: 87px;
+  margin-top: 48px;
+  border-radius: 14px;
+  opacity: 0.72;
+}
+
+.bannerMiddle img {
+  transition: transform 1.2s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.banner:hover .bannerMiddle img {
+  transform: scale(1.04);
+}
+
+.banner:focus-visible {
+  outline: 3px solid #fafafa;
+  outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+  .banner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  .bannerGlowStart {
+    left: -14%;
+    top: -70%;
+    width: 60%;
+  }
+
+  .bannerGlowEnd {
+    right: -12%;
+    top: -60%;
+    bottom: auto;
+    width: 68%;
+  }
+
+  .bannerPosters {
+    height: 250px;
+    padding-top: 30px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .bannerPosters {
+    height: 300px;
+    padding-top: 34px;
+    gap: 34px;
+  }
+
+  .bannerMiddle {
+    width: 190px;
+  }
+
+  .bannerSide {
+    width: 118px;
+    margin-top: 58px;
+  }
+}

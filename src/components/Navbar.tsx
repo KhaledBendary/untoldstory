@@ -27,7 +27,8 @@ const LINKS = [
   { to: '/services', label: 'Services', index: '03' },
   { to: '/about', label: 'About', index: '04' },
   { to: '/insights', label: 'Insights', index: '05' },
-  { to: '/contact', label: 'Contact', index: '06' },
+  { to: '/insights/cartoons', label: 'Cartoons', index: '06' },
+  { to: '/contact', label: 'Contact', index: '07' },
 ];
 
 export default function Navbar({ initialData, initialLocale }: { initialData: ShellData | null; initialLocale: string }) {
@@ -181,8 +182,8 @@ export default function Navbar({ initialData, initialLocale }: { initialData: Sh
             exit={{ clipPath: 'inset(0 0 100% 0)' }}
             transition={{ duration: 0.8, ease: EASE }}
           >
-            <div className="flex-1 flex flex-col justify-center px-5 md:px-10 pt-24">
-              <nav aria-label={tf('Main navigation')}>
+            <div className="menu-list flex-1 min-h-0 overflow-y-auto flex flex-col px-5 md:px-10 pt-28">
+              <nav aria-label={tf('Main navigation')} className="my-auto">
                 {LINKS.map((l, i) => (
                   <div key={l.to} className="overflow-hidden border-b border-white/10">
                     <motion.div
@@ -194,13 +195,13 @@ export default function Navbar({ initialData, initialLocale }: { initialData: Sh
                       <Link
                         href={l.to}
                         onClick={() => setOpen(false)}
-                        className={`group flex items-baseline gap-4 md:gap-8 py-2 md:py-3 transition-colors ${pathname === l.to ? 'text-white' : 'text-white/60 hover:text-white'}`}
+                        className={`group flex items-baseline gap-4 md:gap-8 menu-row transition-colors ${pathname === l.to ? 'text-white' : 'text-white/60 hover:text-white'}`}
                       >
                         <span className="font-mono2 text-[11px] tracking-[0.2em] text-white/55">{l.index}</span>
-                        <span className="font-display menu-title-3rem font-extrabold uppercase tracking-tight leading-[0.95] text-[8vw] sm:text-6xl md:text-7xl lg:text-8xl group-hover:translate-x-3 rtl:group-hover:-translate-x-3 transition-transform duration-500">
+                        <span className="font-display menu-title font-extrabold uppercase tracking-tight leading-[0.95] group-hover:translate-x-3 rtl:group-hover:-translate-x-3 transition-transform duration-500">
                           {t(l.label)}
                         </span>
-                        <ArrowUpRight className="opacity-0 group-hover:opacity-100 transition-opacity w-6 h-6 md:w-10 md:h-10 self-center rtl:-scale-x-100" />
+                        <ArrowUpRight className="hidden sm:block opacity-0 group-hover:opacity-100 transition-opacity w-6 h-6 md:w-10 md:h-10 self-center rtl:-scale-x-100" />
                       </Link>
                     </motion.div>
                   </div>
