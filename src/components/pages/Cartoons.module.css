@@ -3,6 +3,9 @@
  *
  * Every size comes from the height of the window, so the title, the poster and
  * the dots fit on one screen, from a short laptop window to a tall phone.
+ *
+ * overflow: clip rather than hidden, because a hidden box can still be pushed
+ * sideways when a poster at its edge takes the focus.
  */
 .reel {
   --pad: clamp(94px, 13svh, 120px);
@@ -14,6 +17,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  overflow: clip;
   min-height: 100svh;
   padding-top: var(--pad);
   padding-bottom: 10px;
@@ -25,6 +29,7 @@
   inset: 0;
   z-index: 0;
   overflow: hidden;
+  overflow: clip;
   pointer-events: none;
   -webkit-mask-image: linear-gradient(to bottom, #000 74%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 74%, transparent 100%);
@@ -222,11 +227,11 @@
   }
 
   .arrowLeft {
-    left: calc(50% - 108px);
+    left: calc(50% - 102px);
   }
 
   .arrowRight {
-    right: calc(50% - 108px);
+    right: calc(50% - 102px);
   }
 
   .dot {
@@ -247,6 +252,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  overflow: clip;
 }
 
 .glow {
@@ -260,6 +266,7 @@
   grid-template-columns: minmax(0, 1fr);
   isolation: isolate;
   overflow: hidden;
+  overflow: clip;
   background: #101010;
 }
 

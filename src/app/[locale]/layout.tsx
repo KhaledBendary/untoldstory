@@ -304,7 +304,7 @@ return (
       {/* The test version records no visits, and says what it is on every page. */}
       {IS_TEST_SITE ? (
         <div
-          style={{ position: "fixed", insetInlineStart: 12, bottom: 12, zIndex: 300, padding: "8px 14px", borderRadius: 999, background: "#ffd23f", color: "#0a0a0a", font: "600 12px/1 system-ui, sans-serif", pointerEvents: "none" }}
+          style={{ position: "fixed", left: 12, bottom: 12, zIndex: 300, padding: "8px 14px", borderRadius: 999, background: "#ffd23f", color: "#0a0a0a", font: "600 12px/1 system-ui, sans-serif", pointerEvents: "none" }}
         >
           Test version
         </div>
