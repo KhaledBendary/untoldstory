@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { findAdminByEmail, verifyPassword, touchLogin } from "@/lib/auth";
 import { setSession } from "@/lib/admin-session";
+import { IS_TEST_SITE } from "@/lib/test-site";
 
 /**
  * Sign in. A wrong email and a wrong password return the same message and take
@@ -22,6 +23,10 @@ function rateLimited(ip: string) {
 }
 
 export async function POST(request: NextRequest) {
+  if (IS_TEST_SITE) {
+    return NextResponse.json({ error: "The dashboard is closed on the test version" }, { status: 403 });
+  }
+
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
   if (rateLimited(ip)) {
     return NextResponse.json({ error: "محاولات كتير. استنى شوية." }, { status: 429 });

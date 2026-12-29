@@ -14,6 +14,7 @@ import { BRAND, BRAND_ALT, DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo";
 import { getGeoSettings } from "@/lib/seo/geo-store";
 import { organizationSchema, officeSchemas, geoMeta } from "@/lib/seo/geo";
 import { pageMeta } from "@/data/page-meta";
+import { IS_TEST_SITE } from "@/lib/test-site";
 
 /**
  * Self-hosted through next/font rather than a <link> to fonts.googleapis.com.
@@ -300,7 +301,16 @@ return (
         {children}
       </SiteShell>
 
-      <Tracker />
+      {/* The test version records no visits, and says what it is on every page. */}
+      {IS_TEST_SITE ? (
+        <div
+          style={{ position: "fixed", insetInlineStart: 12, bottom: 12, zIndex: 300, padding: "8px 14px", borderRadius: 999, background: "#ffd23f", color: "#0a0a0a", font: "600 12px/1 system-ui, sans-serif", pointerEvents: "none" }}
+        >
+          Test version
+        </div>
+      ) : (
+        <Tracker />
+      )}
     </body>
   </html>
 );

@@ -10,6 +10,7 @@ import { IS_PRODUCTION_BUILD, findProjectAnyLocale, projectDetailWithFallback } 
 import { absoluteUrl, breadcrumbSchema, buildDescription, buildTitle, cleanHeadline, cmsSeo, pageSeo, withNoindex } from "@/lib/seo";
 import { videoFile, youTubeEmbedUrl, youTubeIds, youTubeThumbnail, youTubeWatchUrl } from "@/lib/youtube";
 import { projectFacts, PRODUCED_BY } from "@/data/project-facts";
+import { IS_TEST_SITE } from "@/lib/test-site";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -58,6 +59,8 @@ async function slugList(locale: string) {
   } catch (e) {
     // No CMS, no project pages: fail the build so the last good deployment stays live.
     console.error("Error fetching portfolio for generateStaticParams:", e instanceof Error ? e.message : e);
+    // The test version may run without the database: build it without project pages.
+    if (IS_TEST_SITE) return [];
     throw e;
   }
 }

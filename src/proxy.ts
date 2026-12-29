@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { DEFAULT_LOCALE, isLocale } from "@/lib/i18n";
 import { legacyDestination } from "@/lib/legacy-redirects";
 import { GONE_HTML, isGonePath } from "@/lib/gone-pages";
+import { IS_TEST_SITE } from "@/lib/test-site";
 
 /**
  * Renamed from middleware.ts for Next 16, which deprecated that file
@@ -128,6 +129,12 @@ export function proxy(request: NextRequest) {
   // The dashboard is not a locale. Let /admin through untouched, or the
   // locale rewrite below would send it to /en/admin and 404 it.
   if (first === "admin") {
+    if (IS_TEST_SITE) {
+      return markNonProduction(
+        new NextResponse("The dashboard is closed on the test version. Edit articles on globaluntoldstory.com/admin.", { status: 403 }),
+        request,
+      );
+    }
     return markNonProduction(NextResponse.next(), request);
   }
 

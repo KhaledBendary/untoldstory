@@ -1,4 +1,5 @@
 import nodemailer from "nodemailer";
+import { IS_TEST_SITE } from "@/lib/test-site";
 
 export type ContactMessage = {
   name: string;
@@ -28,6 +29,8 @@ function escapeHtml(value: string) {
 }
 
 function mailConfig() {
+  // The test version never emails anyone.
+  if (IS_TEST_SITE) return null;
   const host = process.env.SMTP_HOST;
   const user = process.env.SMTP_USER;
   const pass = process.env.SMTP_PASS;
